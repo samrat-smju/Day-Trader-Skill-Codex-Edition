@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+trader/state/
+trader/*.json
+!trader/*.example.json
+*.log
